@@ -1,0 +1,9 @@
+# Copyright (c) 2025, user and contributors
+# For license information, please see license.txt
+
+# import frappe
+from frappe.model.document import Document
+
+
+class BuyBike(Document):
+	pass

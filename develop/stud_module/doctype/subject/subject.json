@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-27 14:44:09.615382",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sub_name",
+  "stud_marks",
+  "stud_max_marks",
+  "link"
+ ],
+ "fields": [
+  {
+   "fieldname": "stud_marks",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Marks"
+  },
+  {
+   "fieldname": "stud_max_marks",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Max marks"
+  },
+  {
+   "fieldname": "sub_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Subject Name"
+  },
+  {
+   "fieldname": "link",
+   "fieldtype": "Link",
+   "label": "Link",
+   "options": "experiment"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-26 16:01:37.449521",
+ "modified_by": "Administrator",
+ "module": "stud_module",
+ "name": "subject",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

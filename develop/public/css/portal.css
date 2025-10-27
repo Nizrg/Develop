@@ -1,0 +1,12 @@
+/* Change background of website portal */
+body {
+    background-color: #97bde9;
+    font-family: Arial, sans-serif;
+}
+
+/* Style all buttons */
+.btn {
+    border-radius: 8px;
+    background-color: #328ff3da;
+    color: white;
+}

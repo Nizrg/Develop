@@ -1,0 +1,42 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-26 16:52:44.957288",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "bike_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "bike_name",
+   "fieldtype": "Table MultiSelect",
+   "label": "Bike Name",
+   "options": "Bike List"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-26 16:53:23.747178",
+ "modified_by": "Administrator",
+ "module": "exp",
+ "name": "Buy Bike",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -5,6 +5,76 @@ app_description = "develop"
 app_email = "use@123"
 app_license = "mit"
 
+
+doc_events = {
+    "Customer": {
+        "onload": "develop.customer.on_customer_insert",
+        "on_trash": "develop.customer.on_customer_trash",
+        "validate": "develop.customer.validate_custom_unique_code",
+        "on_update": "develop.customer.show_popup"  
+    },
+    "Student": {
+        "before_save": "develop.events.before_save",
+        # "validate": "develop.database_api_test.student_db_operations"
+    },
+    # "Item": {
+    #     "after_insert" : "develop.Item.set_serial_number_series",
+    # }
+}   
+doctype_js = {
+    "Customer": "/public/js/custom_customer.js",
+    # "Item": "/public/js/custom_item.js",
+    # "Student": "/public/js/student_custom_button.js",
+}
+
+fixtures = [
+    "Student", #exports all the records from student table
+    {"dt":"Student", "filters": [["stud_name"]]}, #to export specific student name from the student table
+]   
+
+scheduler_events = {
+    "daily": [
+        "develop.stud_module.doctype.student.student_utils.update_inactive_students"
+        ],
+    "hourly": [
+            "develop.tasks.fix_customer_group_sequence"
+        ]
+}
+
+override_doctype_class = {
+    "Purchase Order": "develop.override.purchase_order.CustomPurchaseOrder"
+#     "Item": "develop.tasks.CustomItem"
+}
+
+override_whitelisted_methods = {
+    "erpnext.accounts.doctype.sales_invoice.sales_invoice.make_delivery_note": "develop.api.make_delivery_note"
+}
+
+after_migrate = ["develop.custom_task.override_item_methods"]
+
+
+test_string = "value"
+test_list = ["value"]
+test_dict = {
+    "key": "value"
+}
+
+doctype_list_js = {
+    "Student": "public/js/student_list.js",
+    "Customer": "public/js/custom_button_customer.js"
+}
+# app_include_js = ["/assets/develop/public/js/custom_item.js"]
+# app_include_js = ["/assets/develop/js/Custom_desk.js"]
+# app_include_css = ["/assets/develop/css/Custom_desk.css"]
+
+# web_include_js = ["/assets/develop/js/portal.js"]
+# web_include_css = ["/assets/develop/css/portal.css"]
+
+before_install = "develop.setup.install.before_install"
+after_install = "develop.setup.install.after_install"
+after_sync = "develop.setup.install.after_sync"
+
+
 # Apps
 # ------------------
 
@@ -241,4 +311,3 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-

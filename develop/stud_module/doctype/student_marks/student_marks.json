@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-22 11:50:54.244323",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "s_name",
+  "s_roll_num"
+ ],
+ "fields": [
+  {
+   "fieldname": "s_name",
+   "fieldtype": "Data",
+   "label": " s name"
+  },
+  {
+   "fieldname": "s_roll_num",
+   "fieldtype": "Int",
+   "label": "S roll num"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-22 11:51:49.323661",
+ "modified_by": "Administrator",
+ "module": "stud_module",
+ "name": "Student Marks",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
